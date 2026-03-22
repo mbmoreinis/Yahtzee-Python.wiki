@@ -26,9 +26,9 @@ The easiest input method is to scroll through numbers interrupted by button a, w
 ## Outputs
 This is where it gets complicated. Long scrolls will slow the game down. 
 Vocabulary to handle: 
-* **Hand**: 2, 4, 1, 3, 2 - this is initially a scroll of numerals, will soon be a scroll of die faces. Begin with Roll number, e.g. R 2:13 
-* **Reroll Prompt**: Reroll how many 0-5?  - Simplify as R#? 
-* **Reroll Which Prompt**: Reroll which [dice] 1 of 1 (1-5)? - simplify as D+index+?, so for 3 dice: D1? D2? D3?
+* **Hand**: 2, 4, 1, 3, 2 - this is initially a scroll of numerals, will soon be a scroll of die faces. Ideally, begin with Roll number, e.g. R 2:13 
+* **Reroll Prompt**: Reroll how many 0-5?  - Simplify as RR? followed by 1..2..3..4..5..1..2..3..4..5 
+* **Reroll Which Prompt**: Reroll which [dice] 1 of 1 (1-5)? - simplify RW? followed by 1..2..3..4..5..1..2..3..4..5 
 * **Score Categories Prompt**: Score categories are:  1:ones, 2:twos, 3:threes, 4:fours, 5:fives, 6:sixes, 7:3 of a kind, 8:sm straight, 9:lg straight, 10:full house, 11:4 of a kind, 12:yahtzee, 13:chance. Score in which category? - simplify as SC? then scroll through as follows: 1  2  3  4  5  6  3K SS LS FH 4K YZ CH and keep scrolling until Button A. 
 * **Score Report**: You scored 30 for sm straight. Your total is 32 with 2 of 13 hands played.  Simplify as SS = 30 ST = 32 HP 2:13 then pause and wait for button A.  
 * **Repeat**: button B should repeat the last prompt if no button A entered. 
