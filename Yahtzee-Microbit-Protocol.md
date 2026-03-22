@@ -28,6 +28,9 @@ Vocabulary to handle:
 * **Score Report**: You scored 30 for sm straight. Your total is 32 with 2 of 13 hands played.  Simplify as SS = 30 ST = 32 HP 2:13 then pause and wait for button A.  
 * **Repeat**: button B should repeat the last prompt if no button A entered. 
 
+## Alternative
+We could only scroll while button A was pressed, and on release store the last value.  Not sure how that helps ... 
+
 
 
 
