@@ -1,4 +1,5 @@
 # Yahtzee Microbit Protocol
+
 ## Scroll Challenge
 While it would be easy to scroll messages and stop them with a button click to select the displayed value, Microbits does not store what's showing as a value. Instead of scrolling a message string, we need to break up the string into characters and scroll each character, so that the "currently scrolling" character can be separately tracked. 
 
