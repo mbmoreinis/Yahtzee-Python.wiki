@@ -29,9 +29,11 @@ Vocabulary to handle:
 * **Hand**: 2, 4, 1, 3, 2 - this is initially a scroll of numerals, will soon be a scroll of die faces. Ideally, begin with Roll number, e.g. R 2:13 
 * **Reroll Prompt**: Reroll how many 0-5?  - Simplify as RR? followed by 1..2..3..4..5..1..2..3..4..5 
 * **Reroll Which Prompt**: Reroll which [dice] 1 of 1 (1-5)? - simplify RW? followed by 1..2..3..4..5..1..2..3..4..5 
-* **Score Categories Prompt**: Score categories are:  1:ones, 2:twos, 3:threes, 4:fours, 5:fives, 6:sixes, 7:3 of a kind, 8:sm straight, 9:lg straight, 10:full house, 11:4 of a kind, 12:yahtzee, 13:chance. Score in which category? - simplify as SC? then scroll through as follows: 1  2  3  4  5  6  3K SS LS FH 4K YZ CH and keep scrolling until Button A. 
+* **Score Categories Prompt**: Score categories are:  1:ones, 2:twos, 3:threes, 4:fours, 5:fives, 6:sixes, 7:3 of a kind, 8:sm straight, 9:lg straight, 10:full house, 11:4 of a kind, 12:yahtzee, 13:chance. Score in which category? - simplify as SC? then scroll through as follows: 1  2  3  4  5  6  3K SS LS FH 4K YZ CH and keep scrolling until Button A.  Then show choices using hexadecimal code for single character selection, so 1 2 3 4 5 6 7 8 9 A B C D.
+* ** Confirm Choice** State score category selected and offer Y & N Prompts.  Attempt to score if Y, else ask again. 
+* ** Test Choice** Display check or X based on binary tests (is it a Full House?)
 * **Score Report**: You scored 30 for sm straight. Your total is 32 with 2 of 13 hands played.  Simplify as SS = 30 ST = 32 HP 2:13 then pause and wait for button A.  
-* **Repeat**: button B should repeat the last prompt if no button A entered. 
+
 
 ## Alternative
 We could only scroll while button A was pressed, and on release store the last value.  Not sure how that helps ... 
